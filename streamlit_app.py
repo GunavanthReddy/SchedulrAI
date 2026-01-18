@@ -1,6 +1,7 @@
 # streamlit_app.py
 
 import streamlit as st
+import datetime
 
 from app import get_chat, llm_turn, roll_to_future, speak_time
 from voice.stt import transcribe_audio
